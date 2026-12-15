@@ -1,4 +1,4 @@
-<img width="719" height="1600" alt="image" src="https://github.com/user-attachments/assets/69efea3b-c96e-4706-b734-f774864d9283" /># EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
+# EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
 | **Name:*GOKUL PRASAD L* | | **Reg. No.:*26018973* | |
 |---|---|---|---|
