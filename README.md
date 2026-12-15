@@ -1,4 +1,4 @@
-# EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
+<img width="719" height="1600" alt="image" src="https://github.com/user-attachments/assets/69efea3b-c96e-4706-b734-f774864d9283" /># EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
 | **Name:*GOKUL PRASAD L* | | **Reg. No.:*26018973* | |
 |---|---|---|---|
@@ -93,13 +93,13 @@ Build each rectifier in Proteus, with and without the capacitor filter. Use the 
 
 ### Full wave bridge rectifier without filter – waveform
 
-<img width="752" height="449" alt="image" src="https://github.com/user-attachments/assets/dabe56f8-54d6-4ae0-a2f3-f9ce9c41a688" />
+<img width="719" height="1600" alt="image" src="https://github.com/user-attachments/assets/f8ca98e3-49fb-482d-8f02-e69fb24672ba" />
 
 **Figure 7:** Proteus waveform – full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter – waveform
 
-<img width="758" height="444" alt="image" src="https://github.com/user-attachments/assets/7a3e3c83-3fab-4a19-be15-9ad11d6779a1" />
+![Uploading image.png…]()
 
 **Figure 8:** Proteus waveform – full wave bridge rectifier with filter
 
